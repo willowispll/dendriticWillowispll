@@ -1,11 +1,6 @@
-{
-  self,
-  inputs,
-  ...
-}:
-{
+{ self, ... }: {
   flake.hosts.ebrietas.features.hjem = {
-    imports = [ inputs.hjem.finixModules.default ];
+    imports = [ self.inputs.hjem.finixModules.default ];
     hjem = {
       users.willowispll = {
         user = self.userWillowispll.username;

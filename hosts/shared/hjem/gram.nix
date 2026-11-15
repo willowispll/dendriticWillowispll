@@ -35,7 +35,7 @@
           show = true;
         };
         tab_bar = {
-          show_tab_bar_buttons = true;
+          show_tab_bar_buttons = "on_pane_focus";
           show = true;
         };
         title_bar = {

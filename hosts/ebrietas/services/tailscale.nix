@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{ self, ... }: {
   flake.hosts.ebrietas.services.tailscale = {
-    imports = [ inputs.finix-community-modules.nixosModules.tailscale ];
+    imports = [ self.inputs.finix-community-modules.nixosModules.tailscale ];
     services.tailscale.enable = true;
   };
 }

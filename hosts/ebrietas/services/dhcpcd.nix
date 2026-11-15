@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{ self, ... }: {
   flake.hosts.ebrietas.services.dhcpcd = {
-    imports = [ inputs.finix.nixosModules.dhcpcd ];
+    imports = [ self.inputs.finix.nixosModules.dhcpcd ];
     services.dhcpcd = {
       enable = true;
       settings = {

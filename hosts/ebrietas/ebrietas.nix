@@ -20,12 +20,12 @@ in
       self.hosts.ebrietas.programs.bash
       self.hosts.ebrietas.programs.coreutils
       self.hosts.ebrietas.programs.limine
+      self.hosts.ebrietas.programs.niri
       self.hosts.ebrietas.programs.pipewire
       self.hosts.ebrietas.programs.sh
       self.hosts.ebrietas.programs.sudo
-      self.hosts.ebrietas.programs.vxwm
       self.hosts.ebrietas.programs.wireplumber
-      self.hosts.ebrietas.programs.xorg
+      self.hosts.ebrietas.programs.xwayland-satellite
 
       #ebrietasServices
       self.hosts.ebrietas.services.chronyd
@@ -36,6 +36,7 @@ in
       self.hosts.ebrietas.services.ly
       self.hosts.ebrietas.services.nix-daemon
       self.hosts.ebrietas.services.openssh
+      self.hosts.ebrietas.services.polkit
       self.hosts.ebrietas.services.seatd
       self.hosts.ebrietas.services.sysklogd
       self.hosts.ebrietas.services.tailscale
@@ -53,7 +54,6 @@ in
       #sharedHjem
       self.hjemModules.git
       self.hjemModules.gram
-      self.hjemModules.picom
     ];
   };
 }

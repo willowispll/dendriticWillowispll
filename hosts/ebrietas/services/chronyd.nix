@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{ self, ... }: {
   flake.hosts.ebrietas.services.chronyd = {
-    imports = [ inputs.finix.nixosModules.chronyd ];
+    imports = [ self.inputs.finix.nixosModules.chronyd ];
     services.chrony.enable = true;
   };
 }

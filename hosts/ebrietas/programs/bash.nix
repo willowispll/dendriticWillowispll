@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{ self, ... }: {
   flake.hosts.ebrietas.programs.bash = {
-    imports = [ inputs.finix.nixosModules.bash ];
+    imports = [ self.inputs.finix.nixosModules.bash ];
     programs.bash.enable = true;
   };
 }

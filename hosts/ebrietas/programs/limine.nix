@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{ self, ... }: {
   flake.hosts.ebrietas.programs.limine = {
-    imports = [ inputs.finix.nixosModules.limine ];
+    imports = [ self.inputs.finix.nixosModules.limine ];
     programs.limine = {
       enable = true;
       secureBoot.enable = true;

@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{ self, ... }: {
   flake.hosts.ebrietas.programs.vxwm = { pkgs, ... }: {
-    imports = [ inputs.finix.nixosModules.vxwm ];
+    imports = [ self.inputs.finix.nixosModules.vxwm ];
     programs.vxwm = {
       enable = true;
 

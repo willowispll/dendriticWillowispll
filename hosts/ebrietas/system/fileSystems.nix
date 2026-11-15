@@ -14,6 +14,8 @@
       ];
     };
 
-    swapDevices = [ ];
+    swapDevices = [
+      { device = "/var/lib/swapfile"; }
+    ];
   };
 }
