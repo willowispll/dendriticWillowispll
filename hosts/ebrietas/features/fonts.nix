@@ -4,6 +4,7 @@
       packages = [
         pkgs.noto-fonts
         pkgs.nerd-fonts.jetbrains-mono
+        pkgs.noto-fonts-cjk-sans
       ];
 
       fontconfig = {
