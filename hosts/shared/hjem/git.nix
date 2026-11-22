@@ -8,7 +8,7 @@
         };
         user = {
           name = "willowispll";
-          email = "gorelikgleb@astermail.org";
+          email = "code@willowispll.dev";
         };
       };
     };
