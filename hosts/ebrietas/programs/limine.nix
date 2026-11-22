@@ -8,7 +8,7 @@
       extraEntries = ''
         /Windows
           protocol: efi
-        path: uuid(d959c6f8-557d-406a-b4c9-32f559ac7c03):/EFI/Microsoft/Boot/bootmgfw.efi
+        path: uuid(6ba1fa90-8790-4657-9b4d-ba87e14ed096):/EFI/Microsoft/Boot/bootmgfw.efi
       '';
     };
   };
