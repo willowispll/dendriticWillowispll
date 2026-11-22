@@ -1,5 +1,5 @@
 {
-  flake.hjemModules.git = { lib, ... }: {
+  flake.hosts.ebrietas.hjem.git = { lib, ... }: {
     xdg.config.files."git/config" = {
       generator = lib.generators.toINI { };
       value = {

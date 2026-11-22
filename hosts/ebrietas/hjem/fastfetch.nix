@@ -1,5 +1,5 @@
 {
-  flake.hjemModules.fastfetch = { lib, ... }: {
+  flake.hosts.ebrietas.hjem.fastfetch = { lib, ... }: {
     xdg.config.files."fastfetch/config.jsonc" = {
       generator = lib.generators.toJSON { };
       value = {

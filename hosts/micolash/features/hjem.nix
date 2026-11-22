@@ -8,8 +8,8 @@
     imports = [ inputs.hjem.finixModules.default ];
     hjem = {
       users.willowispll = {
-        user = self.userWillowispll.username;
-        directory = self.userWillowispll.homedir;
+        user = self.willowispll.username;
+        directory = self.willowispll.homedir;
         clobberFiles = true;
       };
     };

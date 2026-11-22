@@ -6,10 +6,6 @@
 }:
 {
   options.flake = {
-    hjemModules = lib.mkOption {
-      type = with lib.types; lazyAttrsOf deferredModule;
-      default = { };
-    };
     hosts = lib.mkOption {
       type = with lib.types; lazyAttrsOf (lazyAttrsOf (lazyAttrsOf deferredModule));
       default = { };
@@ -22,7 +18,7 @@
 
   config.flake.lib = {
     hjemWrapper = modules: {
-      hjem.users.${self.userWillowispll.username}.imports = modules;
+      hjem.users.${self.willowispll.username}.imports = modules;
     };
 
     mkSystem =

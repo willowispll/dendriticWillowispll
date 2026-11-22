@@ -1,5 +1,5 @@
 {
-  flake.hjemModules.gram = { lib, ... }: {
+  flake.hosts.micolash.hjem.gram = { lib, ... }: {
     xdg.config.files."gram/settings.jsonc" = {
       generator = lib.generators.toJSON { };
       value = {

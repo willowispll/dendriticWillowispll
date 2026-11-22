@@ -1,5 +1,5 @@
 {
-  flake.hjemModules.picom = { lib, ... }: {
+  flake.hosts.micolash.hjem.picom = { lib, ... }: {
     xdg.config.files."picom/picom.conf" = {
       generator =
         let

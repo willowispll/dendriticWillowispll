@@ -1,5 +1,5 @@
 { lib, ... }: {
-  flake.options.userWillowispll = lib.mkOption {
+  flake.options.willowispll = lib.mkOption {
     readOnly = true;
     type = lib.types.attrsOf lib.types.unspecified;
     default = {
@@ -7,8 +7,7 @@
       homedir = "/home/willowispll";
       locale = "en_US.UTF-8";
       timezone = "Europe/Moscow";
-      stateVersion = "25.05";
-      backupFileExtension = "backup";
+      theme = "catppuccin-mocha";
     };
   };
 }

@@ -1,7 +1,7 @@
 { self, ... }: {
   flake.hosts.micolash.system.user = {
-    users.users."${self.userWillowispll.username}" = {
-      description = "${self.userWillowispll.username}";
+    users.users."${self.willowispll.username}" = {
+      description = "${self.willowispll.username}";
       isNormalUser = true;
       extraGroups = [
         "wheel"

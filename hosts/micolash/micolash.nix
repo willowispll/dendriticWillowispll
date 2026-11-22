@@ -52,8 +52,8 @@ in
 
     hjemModules = [
       #hjemModules
-      self.hjemModules.git
-      self.hjemModules.gram
+      self.hosts.micolash.hjem.git
+      self.hosts.micolash.hjem.gram
     ];
   };
 }
