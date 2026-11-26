@@ -64,8 +64,11 @@
         nativeBuildInputs = [ pkgs.makeBinaryWrapper ];
 
         postBuild = ''
+          mkdir -p $out/gram
+          ln -s ${gramConfig} $out/gram/settings.jsonc
+
           wrapProgram $out/bin/gram \
-            --set XDG_CONFIG_HOME "${gramConfig}"
+            --set XDG_CONFIG_HOME "$out"
         '';
       };
   };
