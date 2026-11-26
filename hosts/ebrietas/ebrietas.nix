@@ -11,7 +11,6 @@ in
       self.hosts.ebrietas.features.environment
       self.hosts.ebrietas.features.finit
       self.hosts.ebrietas.features.fonts
-      self.hosts.ebrietas.features.hjem
       self.hosts.ebrietas.features.nixpkgs
       self.hosts.ebrietas.features.xdg
 
@@ -49,11 +48,6 @@ in
       self.hosts.ebrietas.system.networking
       self.hosts.ebrietas.system.time
       self.hosts.ebrietas.system.user
-    ];
-
-    hjemModules = [
-      self.hosts.ebrietas.hjem.git
-      self.hosts.ebrietas.hjem.gram
     ];
   };
 }

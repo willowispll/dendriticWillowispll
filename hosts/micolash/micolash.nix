@@ -49,11 +49,5 @@ in
       self.hosts.micolash.system.time
       self.hosts.micolash.system.user
     ];
-
-    hjemModules = [
-      #hjemModules
-      self.hosts.micolash.hjem.git
-      self.hosts.micolash.hjem.gram
-    ];
   };
 }

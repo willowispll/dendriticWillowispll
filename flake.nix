@@ -9,11 +9,13 @@
     finix.url = "github:finix-community/finix";
     finix-community-modules.url = "github:finix-community/community-modules";
 
-    #hjem and basix
-    hjem = {
-      url = "github:feel-co/hjem";
+    #helium
+    helium = {
+      url = "github:schembriaiden/helium-browser-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    #basix
     basix = {
       url = "github:NotAShelf/basix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -31,6 +33,11 @@
         (inputs.import-tree ./hosts)
         (inputs.import-tree ./options)
         (inputs.import-tree ./overlays)
+        (inputs.import-tree ./packages)
+      ];
+
+      systems = [
+        "x86_64-linux"
       ];
     };
 }

@@ -1,6 +1,5 @@
 {
   lib,
-  self,
   inputs,
   ...
 }:
@@ -17,29 +16,21 @@
   };
 
   config.flake.lib = {
-    hjemWrapper = modules: {
-      hjem.users.${self.willowispll.username}.imports = modules;
-    };
-
     mkSystem =
       {
         modules,
-        hjemModules ? [ ],
         configuration ? { },
         finix,
       }:
-      let
-        baseModules = modules ++ lib.optional (hjemModules != [ ]) (self.lib.hjemWrapper hjemModules);
-      in
       (
         if finix then
           inputs.finix.lib.finixSystem {
             inherit (inputs.nixpkgs) lib;
-            modules = baseModules;
+            modules = modules;
           }
         else
           inputs.nixpkgs.lib.nixosSystem {
-            modules = baseModules;
+            modules = modules;
           }
       )
       // configuration;

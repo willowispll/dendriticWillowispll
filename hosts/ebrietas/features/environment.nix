@@ -1,21 +1,20 @@
-{
+{ self, ... }: {
   flake.hosts.ebrietas.features.environment = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
-      gitMinimal
-      discord
+      self.packages.${stdenv.hostPlatform.system}.gitMinimalWrapped
       nh
       nil
-      firefox
+      self.inputs.helium.packages.${stdenv.hostPlatform.system}.helium
       xdg-utils
       ncpamixer
       steam
       nerdfetch
-      gram
-      helix
+      self.packages.${stdenv.hostPlatform.system}.gramWrapped
       wbg
-      fuzzel
+      self.packages.${stdenv.hostPlatform.system}.fuzzelWrapped
       kitty
       adwaita-icon-theme
+      concord-tui
     ];
   };
 }
