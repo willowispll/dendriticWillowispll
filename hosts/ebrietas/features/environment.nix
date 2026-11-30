@@ -1,20 +1,24 @@
 { self, ... }: {
   flake.hosts.ebrietas.features.environment = { pkgs, ... }: {
-    environment.systemPackages = with pkgs; [
-      self.packages.${stdenv.hostPlatform.system}.gitMinimalWrapped
-      nh
-      nil
-      self.inputs.helium.packages.${stdenv.hostPlatform.system}.helium
-      xdg-utils
-      ncpamixer
-      steam
-      nerdfetch
-      self.packages.${stdenv.hostPlatform.system}.gramWrapped
-      wbg
-      self.packages.${stdenv.hostPlatform.system}.fuzzelWrapped
-      kitty
-      adwaita-icon-theme
-      concord-tui
+    environment.systemPackages = [
+      #wrappers
+      self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzelWrapped
+      self.packages.${pkgs.stdenv.hostPlatform.system}.gitMinimalWrapped
+      self.packages.${pkgs.stdenv.hostPlatform.system}.gramWrapped
+      self.packages.${pkgs.stdenv.hostPlatform.system}.kittyWrapped
+
+      pkgs.nh
+      pkgs.nil
+      self.inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
+      pkgs.xdg-utils
+      pkgs.ncpamixer
+      pkgs.steam
+      pkgs.nerdfetch
+      pkgs.wbg
+      pkgs.adwaita-icon-theme
+      pkgs.discord
+      pkgs.bluejay
+      pkgs.nautilus
     ];
   };
 }

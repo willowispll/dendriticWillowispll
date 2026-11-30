@@ -28,6 +28,7 @@ in
       self.hosts.ebrietas.programs.xwayland-satellite
 
       #ebrietasServices
+      self.hosts.ebrietas.services.bluetooth
       self.hosts.ebrietas.services.chronyd
       self.hosts.ebrietas.services.dbus
       self.hosts.ebrietas.services.dhcpcd
