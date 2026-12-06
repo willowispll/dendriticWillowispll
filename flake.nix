@@ -3,7 +3,7 @@
 
   inputs = {
     #nixpkgs
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable-small";
 
     #finix
     finix.url = "github:finix-community/finix";
