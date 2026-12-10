@@ -1,4 +1,4 @@
-{
+{ self, ... }: {
   perSystem = { pkgs, ... }: {
     packages.niriWrapped =
       let
@@ -53,9 +53,9 @@
               }
               border {
                   width 4
-                  active-color "#ffc87f"
-                  inactive-color "#505050"
-                  urgent-color "#9b0000"
+                  active-color "${self.willowispll.theme-palette.base0D}"
+                  inactive-color "${self.willowispll.theme-palette.base00}"
+                  urgent-color "${self.willowispll.theme-palette.base00}"
               }
               shadow {
 
