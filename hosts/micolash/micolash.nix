@@ -11,7 +11,6 @@ in
       self.hosts.micolash.features.environment
       self.hosts.micolash.features.finit
       self.hosts.micolash.features.fonts
-      self.hosts.micolash.features.hjem
       self.hosts.micolash.features.nixpkgs
       self.hosts.micolash.features.xdg
 

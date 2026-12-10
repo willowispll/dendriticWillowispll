@@ -1,13 +1,15 @@
-{
+{ self, ... }: {
   flake.hosts.micolash.features.environment = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
       foot
-      fuzzel
+      self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzelWrapped
+      self.packages.${pkgs.stdenv.hostPlatform.system}.gitMinimalWrapped
+      self.packages.${pkgs.stdenv.hostPlatform.system}.gramWrapped
+
       handlr-regex
       concord-tui
-      brave-origin
+      self.inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
       ncpamixer
-      gram
       wbg
 
       nh
@@ -15,7 +17,6 @@
       btop
       nix-tree
       nerdfetch
-      gitMinimal
     ];
   };
 }
