@@ -13,10 +13,11 @@
       pkgs.xdg-utils
       pkgs.ncpamixer
       pkgs.steam
+      pkgs.heroic
       pkgs.nerdfetch
       pkgs.wbg
       pkgs.adwaita-icon-theme
-      pkgs.discord
+      pkgs.discord-development
       pkgs.bluejay
       pkgs.nautilus
     ];
