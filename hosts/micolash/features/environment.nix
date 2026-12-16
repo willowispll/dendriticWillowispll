@@ -1,10 +1,10 @@
 { self, ... }: {
   flake.hosts.micolash.features.environment = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
-      foot
       self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzelWrapped
       self.packages.${pkgs.stdenv.hostPlatform.system}.gitMinimalWrapped
       self.packages.${pkgs.stdenv.hostPlatform.system}.gramWrapped
+      self.packages.${pkgs.stdenv.hostPlatform.system}.kittyWrapped
 
       handlr-regex
       concord-tui

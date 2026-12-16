@@ -22,7 +22,8 @@
                   }
               }
               touchpad {
-                  off
+                  tap
+                  natural-scroll
               }
               mouse {
 
@@ -34,6 +35,12 @@
           output "DP-3" {
               mode "1920x1080@165.003"
               scale 1
+              transform "normal"
+              position x=0 y=0
+          }
+          output "eDP-1" {
+              mode "2160x1440@60.001"
+              scale 1.25
               transform "normal"
               position x=0 y=0
           }

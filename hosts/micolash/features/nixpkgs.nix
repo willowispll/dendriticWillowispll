@@ -4,9 +4,9 @@
       system = "x86_64-linux";
       config.allowUnfree = true;
       overlays = [
-        self.overlays.without-bloat
-        self.overlays.without-systemd
-        self.overlays.without-x11
+        # self.overlays.without-bloat
+        # self.overlays.without-systemd
+        # self.overlays.without-x11
       ];
     };
   };
