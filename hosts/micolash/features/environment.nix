@@ -7,7 +7,6 @@
       self.packages.${pkgs.stdenv.hostPlatform.system}.kittyWrapped
 
       handlr-regex
-      concord-tui
       self.inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
       ncpamixer
       wbg
