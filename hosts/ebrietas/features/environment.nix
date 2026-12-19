@@ -1,7 +1,7 @@
 { self, ... }: {
   flake.hosts.ebrietas.features.environment = { pkgs, ... }: {
     environment.systemPackages = [
-      #wrappers
+      self.packages.${pkgs.stdenv.hostPlatform.system}.fastfetchWrapped
       self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzelWrapped
       self.packages.${pkgs.stdenv.hostPlatform.system}.gitMinimalWrapped
       self.packages.${pkgs.stdenv.hostPlatform.system}.gramWrapped
@@ -14,7 +14,6 @@
       pkgs.ncpamixer
       pkgs.steam
       pkgs.heroic
-      pkgs.nerdfetch
       pkgs.wbg
       pkgs.adwaita-icon-theme
       pkgs.discord-development
