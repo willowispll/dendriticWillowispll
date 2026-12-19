@@ -25,14 +25,20 @@
     inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
       imports = [
-        (inputs.import-tree ./hosts)
-        (inputs.import-tree ./options)
-        (inputs.import-tree ./overlays)
-        (inputs.import-tree ./packages)
+        (inputs.import-tree [
+          ./hosts
+          ./options
+          ./overlays
+          ./packages
+        ])
       ];
 
       systems = [
         "x86_64-linux"
       ];
+
+      perSystem = { pkgs, ... }: {
+        formatter = pkgs.nixfmt-tree;
+      };
     };
 }

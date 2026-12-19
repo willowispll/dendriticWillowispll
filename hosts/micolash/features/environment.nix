@@ -1,4 +1,4 @@
-{ self, ... }: {
+{ self, inputs, ... }: {
   flake.hosts.micolash.features.environment = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
       self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzelWrapped
@@ -7,7 +7,7 @@
       self.packages.${pkgs.stdenv.hostPlatform.system}.kittyWrapped
 
       handlr-regex
-      self.inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
+      inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
       ncpamixer
       wbg
 

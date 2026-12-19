@@ -1,10 +1,6 @@
-{ self, ... }:
-let
-  inherit (self.lib) mkSystem;
-in
-{
-  flake.nixosConfigurations.ebrietas = mkSystem {
-    finix = true;
+{ self, inputs, ... }: {
+  flake.nixosConfigurations.ebrietas = inputs.finix.lib.finixSystem {
+    inherit (inputs.nixpkgs) lib;
 
     modules = [
       #ebrietasFeatures

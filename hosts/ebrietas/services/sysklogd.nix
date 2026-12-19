@@ -1,6 +1,6 @@
-{ self, ... }: {
+{ inputs, ... }: {
   flake.hosts.ebrietas.services.sysklogd = {
-    imports = [ self.inputs.finix.nixosModules.sysklogd ];
+    imports = [ inputs.finix.nixosModules.sysklogd ];
     services.sysklogd.enable = true;
   };
 }

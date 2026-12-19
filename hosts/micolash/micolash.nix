@@ -1,10 +1,6 @@
-{ self, ... }:
-let
-  inherit (self.lib) mkSystem;
-in
-{
-  flake.nixosConfigurations.micolash = mkSystem {
-    finix = true;
+{ self, inputs, ... }: {
+  flake.nixosConfigurations.micolash = inputs.finix.lib.finixSystem {
+    inherit (inputs.nixpkgs) lib;
 
     modules = [
       #micolashFeatures

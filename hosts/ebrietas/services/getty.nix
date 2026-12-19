@@ -1,6 +1,6 @@
-{ self, ... }: {
+{ inputs, ... }: {
   flake.hosts.ebrietas.services.getty = {
-    imports = [ self.inputs.finix.nixosModules.getty ];
+    imports = [ inputs.finix.nixosModules.getty ];
     services.getty = {
       enable = true;
 

@@ -1,6 +1,6 @@
-{ self, ... }: {
+{ inputs, ... }: {
   flake.hosts.ebrietas.programs.sudo = {
-    imports = [ self.inputs.finix.nixosModules.sudo ];
+    imports = [ inputs.finix.nixosModules.sudo ];
     programs.sudo.enable = true;
   };
 }

@@ -1,6 +1,6 @@
-{ self, ... }: {
+{ inputs, ... }: {
   flake.hosts.ebrietas.services.bluetooth = {
-    imports = [ self.inputs.finix.nixosModules.bluetooth ];
+    imports = [ inputs.finix.nixosModules.bluetooth ];
     services.bluetooth.enable = true;
   };
 }

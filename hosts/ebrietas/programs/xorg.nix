@@ -1,6 +1,6 @@
-{ self, ... }: {
+{ inputs, ... }: {
   flake.hosts.ebrietas.programs.xorg = { pkgs, ... }: {
-    imports = [ self.inputs.finix.nixosModules.xorg ];
+    imports = [ inputs.finix.nixosModules.xorg ];
     programs.xorg = {
       enable = true;
       modules = [ pkgs.xf86-video-amdgpu ];

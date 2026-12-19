@@ -1,4 +1,4 @@
-{ self, ... }: {
+{ self, inputs, ... }: {
   flake.hosts.ebrietas.features.environment = { pkgs, ... }: {
     environment.systemPackages = [
       self.packages.${pkgs.stdenv.hostPlatform.system}.fastfetchWrapped
@@ -9,7 +9,7 @@
 
       pkgs.nh
       pkgs.nil
-      self.inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
+      inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
       pkgs.xdg-utils
       pkgs.ncpamixer
       pkgs.steam

@@ -1,4 +1,4 @@
-{
+{ self, ... }: {
   perSystem = { pkgs, ... }: {
     packages.gitMinimalWrapped =
       let
@@ -8,8 +8,8 @@
           };
 
           user = {
-            name = "willowispll";
-            email = "code@willowispll.dev";
+            name = self.willowispll.username;
+            email = self.willowispll.email;
           };
         };
       in
